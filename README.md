@@ -21,3 +21,6 @@ También funciona con node server.js. Abre http://localhost:3000.
 La UI y el servidor dependen del dominio, no al revés.
 ## Multijugador
 En la misma red, usa la IP del equipo servidor y puerto 3000. Para Internet, despliega en un alojamiento Node.js con HTTPS. Las salas viven en memoria, caducan tras una hora sin actividad y se pierden al reiniciar. Para múltiples instancias se necesitaría almacenamiento compartido. No requiere cuentas.
+
+## Iconografía
+Iconos SVG oficiales de [Lucide](https://lucide.dev/icons), incorporados localmente sin conexión a un CDN. Licencia: [licenses/lucide.txt](licenses/lucide.txt).
